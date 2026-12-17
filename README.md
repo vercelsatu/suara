@@ -1,0 +1,2 @@
+# suara
+Suhu sekitar

@@ -1,0 +1,116 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0879c9, #43c6ac);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 400px;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px #0003;
+}
+
+h2 {
+    color: #0879c9;
+    font-size: 22px;
+}
+
+.subtitle {
+    color: #777;
+    margin: 10px 0 25px;
+}
+
+.temperature {
+    background: #e8f5ff;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.temperature span {
+    font-size: 45px;
+}
+
+.temperature h1 {
+    font-size: 55px;
+    color: #0879c9;
+    margin: 10px;
+}
+
+.temperature p {
+    color: #555;
+}
+
+.info {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.item {
+    flex: 1;
+    background: #f2f7fa;
+    padding: 15px 5px;
+    border-radius: 12px;
+}
+
+.item span {
+    font-size: 25px;
+}
+
+.item p {
+    font-size: 12px;
+    margin: 8px 0;
+}
+
+.item h3 {
+    color: #0879c9;
+    font-size: 16px;
+}
+
+#lokasi {
+    font-size: 13px;
+    margin: 15px 0;
+    color: #555;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #0879c9;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+.btnStop {
+    background: #e74c3c;
+}
+
+#status {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #555;
+}

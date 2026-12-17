@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informasi Suhu Sekitar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>🌤️ SUHU DI SEKITAR KITA</h2>
+    <p class="subtitle">Informasi Cuaca dan Suhu Terkini</p>
+
+    <div class="temperature">
+        <span id="icon">🌡️</span>
+        <h1 id="suhu">--°C</h1>
+        <p id="kondisi">Tekan tombol untuk cek suhu</p>
+    </div>
+
+    <div class="info">
+        <div class="item">
+            <span>💧</span>
+            <p>Kelembapan</p>
+            <h3 id="lembap">--%</h3>
+        </div>
+
+        <div class="item">
+            <span>💨</span>
+            <p>Kecepatan Angin</p>
+            <h3 id="angin">-- km/jam</h3>
+        </div>
+    </div>
+
+    <p id="lokasi">Lokasi: Belum diketahui</p>
+
+    <button id="btnCek" onclick="cekSuhu()">
+        🔊 CEK SUHU SEKARANG
+    </button>
+
+    <button class="btnStop" onclick="stopSuara()">
+        ⏹ HENTIKAN SUARA
+    </button>
+
+    <p id="status"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
